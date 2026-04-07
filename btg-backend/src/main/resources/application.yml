@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  mail:
+    host: ${SMTP_HOST:smtp.gmail.com}
+    port: ${SMTP_PORT:587}
+    username: ${SMTP_USERNAME:tu_email@gmail.com}
+    password: ${SMTP_PASSWORD:tu_password_de_aplicacion}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+btg:
+  database:
+    name: ${DB_NAME:btg_data.db}
+    user: ${DB_USER:btg_user}
+    password: ${DB_PASSWORD:btg_password}
+  notification:
+    twilio:
+      account-sid: ${TWILIO_ACCOUNT_SID:ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+      auth-token: ${TWILIO_AUTH_TOKEN:your_auth_token}
+      phone-number: ${TWILIO_PHONE_NUMBER:+1XXXXXXXXXX}
+    default-email: ${DEFAULT_EMAIL:cliente@ejemplo.com}
+    default-phone: ${DEFAULT_PHONE:+573000000000}
